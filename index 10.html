@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Services - Hospital Website</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef5ff;color:#222;}
+header{
+  background:#005bbb;padding:15px 40px;color:white;
+  display:flex;justify-content:space-between;align-items:center;
+}
+nav a{
+  color:white;margin-left:20px;text-decoration:none;
+  font-size:17px;font-weight:bold;
+}
+nav a:hover{text-decoration:underline;}
+
+.content{padding:40px 60px;}
+h2{font-size:32px;margin-bottom:20px;color:#004aad;}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.box{
+  background:white;padding:20px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 3px 8px rgba(0,0,0,0.2);
+  font-size:18px;
+}
+
+footer{
+  background:#003f7d;color:white;
+  text-align:center;padding:12px;margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Hospital Website</h1>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="content">
+  <h2>Our Medical Services</h2>
+
+  <div class="services-grid">
+    <div class="box">🫀 Cardiology</div>
+    <div class="box">🧠 Neurology</div>
+    <div class="box">👶 Pediatrics</div>
+    <div class="box">🧪 Pathology</div>
+    <div class="box">👁️ Eye Care</div>
+    <div class="box">🦴 Orthopedics</div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Hospital Website. All rights reserved.
+</footer>
+
+</body>
+</html>

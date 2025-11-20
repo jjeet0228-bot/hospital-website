@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Admin Login - Hospital Website</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef5ff;}
+
+header{
+  background:#005bbb;color:white;padding:15px 40px;
+  text-align:center;font-size:25px;font-weight:bold;
+}
+
+.login-box{
+  background:white;width:100%;max-width:400px;
+  margin:60px auto;padding:25px;border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+label{font-weight:bold;margin-top:10px;display:block;}
+input{
+  width:100%;padding:10px;margin-bottom:15px;
+  border:1px solid #555;border-radius:5px;
+}
+
+button{
+  width:100%;padding:12px;background:#005bbb;color:white;
+  border:none;border-radius:5px;font-size:17px;cursor:pointer;
+}
+button:hover{background:#004999;}
+
+footer{
+  background:#003f7d;color:white;text-align:center;padding:12px;
+  position:fixed;width:100%;bottom:0;
+}
+</style>
+</head>
+
+<body>
+
+<header>Admin Login</header>
+
+<div class="login-box">
+  <form onsubmit="return validateAdmin();">
+
+    <label>Username</label>
+    <input type="text" id="adminUser">
+
+    <label>Password</label>
+    <input type="password" id="adminPass">
+
+    <button type="submit">Login</button>
+  </form>
+</div>
+
+<footer>© 2025 Hospital Website</footer>
+
+<script>
+function validateAdmin(){
+  let user=document.getElementById("adminUser").value.trim();
+  let pass=document.getElementById("adminPass").value.trim();
+
+  if(user.length<3){alert("Enter valid Username");return false;}
+  if(pass.length<6){alert("Password must be at least 6 characters");return false;}
+
+  alert("Login Successful!");
+  return true;
+}
+</script>
+
+</body>
+</html>

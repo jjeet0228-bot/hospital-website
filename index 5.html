@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Admin Dashboard - Hospital Website</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef5ff;}
+
+/* SIDEBAR */
+.sidebar{
+  width:220px;background:#005bbb;color:white;
+  height:100vh;position:fixed;top:0;left:0;padding:20px;
+}
+.sidebar h2{
+  text-align:center;margin-bottom:15px;
+}
+.sidebar a{
+  display:block;color:white;text-decoration:none;
+  padding:10px;margin-top:10px;border-radius:5px;
+  font-weight:bold;
+}
+.sidebar a:hover{background:#003f7d;}
+
+/* MAIN CONTENT */
+.main{
+  margin-left:240px;padding:30px;
+}
+h2{font-size:30px;color:#004aad;margin-bottom:20px;}
+
+.cards{
+  display:flex;gap:20px;
+}
+.card{
+  flex:1;background:white;padding:20px;border-radius:10px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.2);
+  text-align:center;font-size:20px;font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Admin Panel</h2>
+  <a href="admin-dashboard.html">Dashboard</a>
+  <a href="manage-doctors.html">Manage Doctors</a>
+  <a href="manage-appointments.html">Appointments</a>
+  <a href="logout.html">Logout</a>
+</div>
+
+<div class="main">
+  <h2>Welcome Admin</h2>
+
+  <div class="cards">
+    <div class="card">Total Doctors<br>25</div>
+    <div class="card">Appointments<br>120</div>
+    <div class="card">Departments<br>6</div>
+  </div>
+</div>
+
+</body>
+</html>

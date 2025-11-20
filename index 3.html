@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Book Appointment - Hospital Website</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef5ff;}
+header{
+  background:#005bbb;color:white;padding:15px 40px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+nav a{
+  color:white;margin-left:20px;text-decoration:none;
+  font-size:17px;font-weight:bold;
+}
+nav a:hover{text-decoration:underline;}
+
+.content{padding:40px 60px;}
+h2{font-size:32px;color:#004aad;margin-bottom:20px;}
+
+form{
+  background:white;padding:25px;border-radius:10px;
+  width:100%;max-width:500px;margin:auto;
+  box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+label{font-weight:bold;margin-top:10px;display:block;}
+input,select{
+  width:100%;padding:10px;margin-top:5px;margin-bottom:15px;
+  border:1px solid #555;border-radius:5px;
+}
+button{
+  padding:12px 20px;background:#005bbb;color:white;
+  border:none;border-radius:6px;font-size:17px;cursor:pointer;
+}
+button:hover{background:#004999;}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Hospital Website</h1>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="content">
+  <h2>Book Appointment</h2>
+
+  <form onsubmit="return validateAppointment();">
+
+    <label>Full Name</label>
+    <input type="text" id="name">
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <label>Phone Number</label>
+    <input type="text" id="phone">
+
+    <label>Select Department</label>
+    <select id="department">
+      <option value="">-- Select --</option>
+      <option>Cardiology</option>
+      <option>Neurology</option>
+      <option>Gynecology</option>
+      <option>Orthopedics</option>
+    </select>
+
+    <label>Select Date</label>
+    <input type="date" id="date">
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Hospital Website. All rights reserved.
+</footer>
+
+<script>
+function validateAppointment(){
+  let name=document.getElementById('name').value.trim();
+  let email=document.getElementById('email').value.trim();
+  let phone=document.getElementById('phone').value.trim();
+  let dept=document.getElementById('department').value;
+  let date=document.getElementById('date').value;
+
+  if(name.length<3){alert("Enter valid Name");return false;}
+  if(!email.includes("@")||!email.includes(".")){alert("Invalid Email");return false;}
+  if(phone.length!=10||isNaN(phone)){alert("Phone must be 10 digits");return false;}
+  if(dept===""){alert("Select a Department");return false;}
+  if(date===""){alert("Choose Appointment Date");return false;}
+
+  alert("Appointment Submitted Successfully!");
+  return true;
+}
+</script>
+
+</body>
+</html>

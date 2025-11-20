@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Manage Doctors - Hospital Website</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef5ff;}
+
+/* SIDEBAR */
+.sidebar{
+  width:220px;background:#005bbb;color:white;
+  height:100vh;position:fixed;top:0;left:0;padding:20px;
+}
+.sidebar h2{text-align:center;margin-bottom:15px;}
+.sidebar a{
+  display:block;color:white;text-decoration:none;
+  padding:10px;margin-top:10px;border-radius:5px;
+  font-weight:bold;
+}
+.sidebar a:hover{background:#003f7d;}
+
+/* MAIN */
+.main{margin-left:240px;padding:30px;}
+h2{font-size:30px;color:#004aad;margin-bottom:20px;}
+
+form{
+  background:white;padding:20px;width:100%;max-width:400px;
+  border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+label{font-weight:bold;margin-top:10px;display:block;}
+input{
+  width:100%;padding:10px;margin-bottom:10px;
+  border:1px solid #555;border-radius:5px;
+}
+button{
+  width:100%;padding:12px;background:#005bbb;color:white;
+  border:none;border-radius:6px;font-size:17px;cursor:pointer;
+}
+button:hover{background:#004999;}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Admin Panel</h2>
+  <a href="admin-dashboard.html">Dashboard</a>
+  <a href="manage-doctors.html">Manage Doctors</a>
+  <a href="manage-appointments.html">Appointments</a>
+  <a href="logout.html">Logout</a>
+</div>
+
+<div class="main">
+  <h2>Add Doctor</h2>
+
+  <form onsubmit="return validateDoctor();">
+    <label>Doctor Name</label>
+    <input type="text" id="dname">
+
+    <label>Specialization</label>
+    <input type="text" id="dspec">
+
+    <label>Experience (Years)</label>
+    <input type="number" id="exp">
+
+    <button type="submit">Add Doctor</button>
+  </form>
+</div>
+
+<script>
+function validateDoctor(){
+  let n=document.getElementById("dname").value.trim();
+  let s=document.getElementById("dspec").value.trim();
+  let e=document.getElementById("exp").value.trim();
+
+  if(n.length<3){alert("Doctor name too short");return false;}
+  if(s.length<3){alert("Enter valid specialization");return false;}
+  if(e==""||e<=0){alert("Experience must be positive");return false;}
+
+  alert("Doctor Added Successfully!");
+  return true;
+}
+</script>
+
+</body>
+</html>

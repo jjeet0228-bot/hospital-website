@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Manage Appointments</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef5ff;}
+
+/* SIDEBAR */
+.sidebar{
+  width:220px;background:#005bbb;color:white;
+  height:100vh;position:fixed;top:0;left:0;padding:20px;
+}
+.sidebar h2{text-align:center;margin-bottom:15px;}
+.sidebar a{
+  display:block;color:white;text-decoration:none;
+  padding:10px;margin-top:10px;border-radius:5px;
+  font-weight:bold;
+}
+.sidebar a:hover{background:#003f7d;}
+
+/* MAIN */
+.main{margin-left:240px;padding:30px;}
+h2{font-size:30px;color:#004aad;margin-bottom:20px;}
+
+table{
+  width:100%;background:white;border-collapse:collapse;
+  box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+th,td{
+  padding:12px;border:1px solid #777;text-align:center;
+}
+th{background:#005bbb;color:white;}
+
+.btn-approve{
+  background:#2ecc71;color:white;border:none;padding:8px 14px;
+  border-radius:5px;cursor:pointer;
+}
+.btn-del{
+  background:#e63946;color:white;border:none;padding:8px 14px;
+  border-radius:5px;cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>Admin Panel</h2>
+  <a href="admin-dashboard.html">Dashboard</a>
+  <a href="manage-doctors.html">Manage Doctors</a>
+  <a href="manage-appointments.html">Appointments</a>
+  <a href="logout.html">Logout</a>
+</div>
+
+<div class="main">
+  <h2>Appointments List</h2>
+
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Date</th>
+      <th>Action</th>
+    </tr>
+
+    <tr>
+      <td>Rohit Sharma</td>
+      <td>Cardiology</td>
+      <td>2025-11-20</td>
+      <td>
+        <button class="btn-approve">Approve</button>
+        <button class="btn-del">Delete</button>
+      </td>
+    </tr>
+
+  </table>
+</div>
+
+</body>
+</html>

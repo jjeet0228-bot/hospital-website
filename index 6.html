@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Hospital Website - Home</title>
+
+<!-- INLINE CSS START -->
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#eef5ff;
+  color:#1b1b1b;
+}
+
+/* HEADER */
+header{
+  background:#005bbb;
+  padding:15px 40px;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header h1{
+  font-size:26px;
+}
+
+nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-size:17px;
+  font-weight:bold;
+}
+
+nav a:hover{
+  text-decoration:underline;
+}
+
+/* HERO */
+.hero{
+  padding:120px 40px;
+  text-align:center;
+}
+
+.hero h2{
+  font-size:40px;
+  color:#004aad;
+}
+
+.hero p{
+  font-size:18px;
+  margin-top:10px;
+  color:#333;
+}
+
+.hero button{
+  margin-top:20px;
+  padding:12px 25px;
+  background:#007bff;
+  color:white;
+  border:none;
+  font-size:18px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.hero button:hover{
+  background:#0056cc;
+}
+
+/* FOOTER */
+footer{
+  background:#003f7d;
+  padding:10px;
+  color:white;
+  text-align:center;
+  font-size:14px;
+  margin-top:40px;
+}
+</style>
+<!-- INLINE CSS END -->
+
+</head>
+<body>
+
+<header>
+  <h1>Hospital Website</h1>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Your Health, Our Priority</h2>
+  <p>We provide world-class medical services for you and your family.</p>
+  <button onclick="alert('Redirecting to Appointment Page')">Make Appointment</button>
+</section>
+
+<footer>
+  © 2025 Hospital Website. All rights reserved.
+</footer>
+
+</body>
+</html
